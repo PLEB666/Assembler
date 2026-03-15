@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;03_MFS_SOS_04_blink_ADC/050_MFS_SOS_blink_ADC.launch&apos; to &apos;03_MFS_SOS_04_blink_ADC.launch&apos;" description="Rename resource &apos;050_MFS_SOS_blink_ADC.launch&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="050_MFS_SOS_blink_ADC.launch" name="03_MFS_SOS_04_blink_ADC.launch" stamp="1675073870042" updateReferences="false"/>
+</session>

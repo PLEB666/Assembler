@@ -1,0 +1,10 @@
+11:34:13 **** Incremental Build of configuration Debug for project 03_MFS_SOS_03_blink_S1 ****
+make -j8 all 
+arm-none-eabi-size   03_MFS_SOS_03_blink_S1.elf 
+   text	   data	    bss	    dec	    hex	filename
+  19608	    532	   1636	  21776	   5510	03_MFS_SOS_03_blink_S1.elf
+Finished building: default.size.stdout
+ 
+
+11:34:13 Build Finished. 0 errors, 0 warnings. (took 237ms)
+

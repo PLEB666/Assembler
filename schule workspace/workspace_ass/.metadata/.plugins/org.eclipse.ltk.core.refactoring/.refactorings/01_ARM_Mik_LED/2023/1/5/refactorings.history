@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;01_ARM_Mik_LED/010_LED_an Debug.launch&apos; to &apos;01_ARM_Mik_LED Debug.launch&apos;" description="Rename resource &apos;010_LED_an Debug.launch&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="010_LED_an Debug.launch" name="01_ARM_Mik_LED Debug.launch" stamp="1675073055355" updateReferences="true"/>
+</session>

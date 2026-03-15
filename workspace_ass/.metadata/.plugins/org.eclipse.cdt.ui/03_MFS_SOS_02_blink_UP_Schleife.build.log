@@ -1,0 +1,10 @@
+11:34:13 **** Incremental Build of configuration Debug for project 03_MFS_SOS_02_blink_UP_Schleife ****
+make -j8 all 
+arm-none-eabi-size   03_MFS_SOS_02_blink_UP_Schleife.elf 
+   text	   data	    bss	    dec	    hex	filename
+  19572	    532	   1636	  21740	   54ec	03_MFS_SOS_02_blink_UP_Schleife.elf
+Finished building: default.size.stdout
+ 
+
+11:34:13 Build Finished. 0 errors, 0 warnings. (took 224ms)
+

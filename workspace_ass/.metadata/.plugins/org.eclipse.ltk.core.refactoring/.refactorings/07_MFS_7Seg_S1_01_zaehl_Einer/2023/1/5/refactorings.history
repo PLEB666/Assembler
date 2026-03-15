@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;07_MFS_7Seg_S1_01_zaehl_Einer/110_MFS_7Seg_S1_zaehl_Einer.launch&apos; to &apos;07_MFS_7Seg_S1_01_zaehl_Einer.launch&apos;" description="Rename resource &apos;110_MFS_7Seg_S1_zaehl_Einer.launch&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="110_MFS_7Seg_S1_zaehl_Einer.launch" name="07_MFS_7Seg_S1_01_zaehl_Einer.launch" stamp="1675074705263" updateReferences="true"/>
+</session>

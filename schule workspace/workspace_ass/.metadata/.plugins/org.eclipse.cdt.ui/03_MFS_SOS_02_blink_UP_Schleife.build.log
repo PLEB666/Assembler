@@ -1,0 +1,20 @@
+08:38:31 **** Incremental Build of configuration Debug for project 03_MFS_SOS_02_blink_UP_Schleife ****
+make -j8 all 
+arm-none-eabi-gcc -mcpu=cortex-m3 -g3 -c -x assembler-with-cpp -MMD -MP -MF"Core/Src/mainasm.d" -MT"Core/Src/mainasm.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/mainasm.o" "../Core/Src/mainasm.s"
+arm-none-eabi-gcc -o "03_MFS_SOS_02_blink_UP_Schleife.elf" @"objects.list"   -mcpu=cortex-m3 -T"F:\Schule\Inf H\schule workspace\workspace_ass\03_MFS_SOS_02_blink_UP_Schleife\STM32L152RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="03_MFS_SOS_02_blink_UP_Schleife.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: 03_MFS_SOS_02_blink_UP_Schleife.elf
+ 
+arm-none-eabi-size   03_MFS_SOS_02_blink_UP_Schleife.elf 
+arm-none-eabi-objdump -h -S  03_MFS_SOS_02_blink_UP_Schleife.elf  > "03_MFS_SOS_02_blink_UP_Schleife.list"
+arm-none-eabi-objcopy  -O binary  03_MFS_SOS_02_blink_UP_Schleife.elf  "03_MFS_SOS_02_blink_UP_Schleife.bin"
+   text	   data	    bss	    dec	    hex	filename
+  19512	    532	   1636	  21680	   54b0	03_MFS_SOS_02_blink_UP_Schleife.elf
+Finished building: default.size.stdout
+ 
+Finished building: 03_MFS_SOS_02_blink_UP_Schleife.bin
+ 
+Finished building: 03_MFS_SOS_02_blink_UP_Schleife.list
+ 
+
+08:38:31 Build Finished. 0 errors, 0 warnings. (took 723ms)
+

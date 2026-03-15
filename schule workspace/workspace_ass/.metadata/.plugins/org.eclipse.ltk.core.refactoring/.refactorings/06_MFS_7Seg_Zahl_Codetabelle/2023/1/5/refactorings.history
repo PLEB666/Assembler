@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;06_MFS_7Seg_Zahl_Codetabelle/100_MFS_7Seg_Zahl_Codetabelle.launch&apos; to &apos;06_MFS_7Seg_Zahl_Codetabelle.launch&apos;" description="Rename resource &apos;100_MFS_7Seg_Zahl_Codetabelle.launch&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="100_MFS_7Seg_Zahl_Codetabelle.launch" name="06_MFS_7Seg_Zahl_Codetabelle.launch" stamp="1675074671923" updateReferences="true"/>
+</session>

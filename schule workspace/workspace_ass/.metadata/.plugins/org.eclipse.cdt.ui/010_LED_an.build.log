@@ -1,0 +1,20 @@
+11:01:28 **** Incremental Build of configuration Debug for project 010_LED_an ****
+make -j8 all 
+arm-none-eabi-gcc -mcpu=cortex-m3 -g3 -c -x assembler-with-cpp -MMD -MP -MF"Core/Src/mainasm.d" -MT"Core/Src/mainasm.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/mainasm.o" "../Core/Src/mainasm.s"
+arm-none-eabi-gcc -o "010_LED_an.elf" @"objects.list"   -mcpu=cortex-m3 -T"C:\Users\birgi\Documents\01_Data\00_Schuljahr_2223\2223_TGIE_Hardware\TI_II\020_Mikrocontroller_Programmierung\vorlage\workspace_ass\010_LED_an\STM32L152RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="010_LED_an.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: 010_LED_an.elf
+ 
+arm-none-eabi-size   010_LED_an.elf 
+arm-none-eabi-objdump -h -S  010_LED_an.elf  > "010_LED_an.list"
+arm-none-eabi-objcopy  -O binary  010_LED_an.elf  "010_LED_an.bin"
+   text	   data	    bss	    dec	    hex	filename
+  19396	    532	   1636	  21564	   543c	010_LED_an.elf
+Finished building: default.size.stdout
+ 
+Finished building: 010_LED_an.bin
+ 
+Finished building: 010_LED_an.list
+ 
+
+11:01:28 Build Finished. 0 errors, 0 warnings. (took 615ms)
+

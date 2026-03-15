@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;10_MFS_7Seg_Unterprogramme/10_MFS_7Seg_ADC_Multiplex.ioc&apos; to &apos;10_MFS_7Seg_Unterprogramme.ioc&apos;" description="Rename resource &apos;10_MFS_7Seg_ADC_Multiplex.ioc&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="10_MFS_7Seg_ADC_Multiplex.ioc" name="10_MFS_7Seg_Unterprogramme.ioc" stamp="1685000824266" updateReferences="true"/>
+</session>

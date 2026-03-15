@@ -1,0 +1,21 @@
+.syntax unified
+.equ L152,1
+.include "../Core/Src/regs.s"
+.global mainasm
+mainasm:
+
+/*
+    Ampel Program
+*/
+
+main:
+	ldr R1, =GPIOC
+	mov R6, #0b01000000		//rot
+	mov R7, #0b10000000		//gelb
+	movw R8,#0b100000000	//gruen
+	mov R9, #0b11000000		//rot-gelb
+	schleife:
+		strb R6, [R1,ODR]
+		b schleife
+
+.end

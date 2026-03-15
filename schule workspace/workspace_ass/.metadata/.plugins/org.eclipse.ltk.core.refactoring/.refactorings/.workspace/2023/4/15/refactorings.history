@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">&#x0A;<refactoring comment="Rename resource &apos;02_ARM_Mik_LED_blink&apos; to &apos;02_ARM_Mik_LED_Ampel&apos;" description="Rename resource &apos;02_ARM_Mik_LED_blink&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/02_ARM_Mik_LED_blink" name="02_ARM_Mik_LED_Ampel" stamp="1681238439499" updateReferences="true"/>&#x0A;<refactoring comment="Rename resource &apos;02_ARM_Mik_LED_Ampel&apos; to &apos;02_ARM_Mik_LED_blink&apos;" description="Rename resource &apos;02_ARM_Mik_LED_Ampel&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/02_ARM_Mik_LED_Ampel" name="02_ARM_Mik_LED_blink" stamp="1681241602547" updateReferences="true"/>
+</session>

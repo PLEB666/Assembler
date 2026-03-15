@@ -1,0 +1,20 @@
+12:15:45 **** Incremental Build of configuration Debug for project 03_MFS_SOS_04_blink_ADC ****
+make -j8 all 
+arm-none-eabi-gcc -mcpu=cortex-m3 -g3 -c -x assembler-with-cpp -MMD -MP -MF"Core/Src/mainasm.d" -MT"Core/Src/mainasm.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/mainasm.o" "../Core/Src/mainasm.s"
+arm-none-eabi-gcc -o "03_MFS_SOS_04_blink_ADC.elf" @"objects.list"   -mcpu=cortex-m3 -T"E:\Schule\Inf H\schule workspace\workspace_ass\03_MFS_SOS_04_blink_ADC\STM32L152RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="03_MFS_SOS_04_blink_ADC.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: 03_MFS_SOS_04_blink_ADC.elf
+ 
+arm-none-eabi-size   03_MFS_SOS_04_blink_ADC.elf 
+arm-none-eabi-objdump -h -S  03_MFS_SOS_04_blink_ADC.elf  > "03_MFS_SOS_04_blink_ADC.list"
+arm-none-eabi-objcopy  -O binary  03_MFS_SOS_04_blink_ADC.elf  "03_MFS_SOS_04_blink_ADC.bin"
+   text	   data	    bss	    dec	    hex	filename
+  21276	    532	   1724	  23532	   5bec	03_MFS_SOS_04_blink_ADC.elf
+Finished building: default.size.stdout
+ 
+Finished building: 03_MFS_SOS_04_blink_ADC.bin
+ 
+Finished building: 03_MFS_SOS_04_blink_ADC.list
+ 
+
+12:15:46 Build Finished. 0 errors, 0 warnings. (took 838ms)
+

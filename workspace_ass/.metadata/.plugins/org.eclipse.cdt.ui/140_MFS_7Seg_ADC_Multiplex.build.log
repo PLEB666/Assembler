@@ -1,0 +1,10 @@
+11:22:31 **** Incremental Build of configuration Debug for project 140_MFS_7Seg_ADC_Multiplex ****
+make -j8 all 
+arm-none-eabi-size   140_MFS_7Seg_ADC_Multiplex.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21736	    532	   1724	  23992	   5db8	140_MFS_7Seg_ADC_Multiplex.elf
+Finished building: default.size.stdout
+ 
+
+11:22:32 Build Finished. 0 errors, 0 warnings. (took 233ms)
+

@@ -1,0 +1,180 @@
+A1
+a)512kB
+b)0x20000000
+
+################################################################################
+A2
+a)In der Linkregister wird die Adresse gespeichert, an welcher Stelle das Programm ist
+
+b)
+mov R1, #10
+mov R2, #0b10011
+movw R3, 0xC3B5
+push {R1,R2,R3}
+
+################################################################################
+A3
+a)Vereinfacht, optimiert und verschönnert das Hauptprogramm.
+
+b)
+quadrieren:
+	push {LR}
+	MUL R0, R1, R1
+	pop {LR}
+	Bx lr
+
+################################################################################
+A4
+beliebig:
+	.byte 0b1111, 0b11000011, 0b00100011, 0b1010
+	
+################################################################################
+A5
+a)	
+ldr R1, =0x20004000		//Adresse Ram
+mov R2, #0				//Offset und Zahl
+ldr R3, =Zahlen			//Adresse Zahlen Tabelle
+schleife:
+	ldrb R5, [R3,R2]	//Zahl aus Zahlen Tabelle rausholen
+	str R2, [R1, R2]	//Zahl im Ram schreiben
+	add R2, #1
+	cmp R2, 10
+	beq done
+	b schleife
+done:
+b done
+
+Zahlen:
+	.byte 0b00000011, 0b10011111, 0b00100101, 0b00001101, 0b10011001, 0b01001001, 0b01000001, 0b00011111, 0b00000001, 0b00001001
+
+
+b)
+mainasm:
+.equ Einerstelle,Bit12
+
+main:
+ldr R1, =0x20004000		//Adresse Ram
+mov R2, #0				//Offset und Zahl
+ldr R3, =Zahlen			//Adresse Zahlen Tabelle
+mov R8, #0
+schleife:
+	ldrb R5, [R3,R2]	//Zahl aus Zahlen Tabelle rausholen
+	str R2, [R1, R2]	//Zahl im Ram schreiben
+	add R2, #1
+	cmp R2, 10
+	beq anzeigen
+	b schleife
+anzeigen:
+	ldrb R0, [R1,R2]
+	add R0, Einerstelle
+	BL MFS_sendWord
+	mov R0, #500
+	BL wait_ms
+	sub R2, #1
+	cmp R2, #0
+	beq done
+	b anzeigen
+done:
+	ldrb R0, [R1,R2]
+	add R0, Einerstelle
+	BL MFS_sendWord
+b done
+	
+
+Zahlen:
+	.byte 0b00000011, 0b10011111, 0b00100101, 0b00001101, 0b10011001, 0b01001001, 0b01000001, 0b00011111, 0b00000001, 0b00001001
+.end
+
+################################################################################
+A6
+mainasm:
+.equ Einerstelle,Bit12
+.equ Zehnerstelle,Bit13
+
+main:
+ldr R1, =Zahlen
+mov R2, #0		//Offset einer
+mov R3, #2		//Offset zehner
+mov R9, #0		//Timer
+
+zahlholen:
+	mov R9, #0		//Timer reset
+	cmp R2, #10
+	beq reseteiner
+	cmp R3, #10
+	beq resetzehner
+	ldrb R5, [R1,R2]	//einer Zahl
+	add R5, Einerstelle
+	
+	ldrb R6, [R1,R3]	//zehner Zahl
+	add R6, Zehnerstelle
+	
+	add R2, #1
+	add R3, #1
+	
+zahlzeigen:
+	mov R0, R5
+	BL MFS_sendWord
+	mov R0, R6
+	BL MFS_sendWord
+	add R9, #1
+	cmp R9, #8192
+	beq zahlholen
+	b zahlzeigen
+	
+reseteiner:
+mov R2, #0
+b zahlholen
+
+resetzehner:
+mov R3, #0
+b zahlholen
+
+
+
+Zahlen:
+	.byte 0b00000011, 0b10011111, 0b00100101, 0b00001101, 0b10011001, 0b01001001, 0b01000001, 0b00011111, 0b00000001, 0b00001001
+.end
+
+################################################################################
+A7
+
+mainasm:
+.equ TasterA1, 0b0010
+
+main:
+ldr R1, =AnzeigeA
+ldr R2, =AnzeigeB
+ldr R3, =GPIOA
+ldr R4, =GPIOB
+mov R5, #0			//Anzahl Zuschauer
+schleife:
+	ldrb R7, [R3,IDR]
+	tst R7, TasterA1
+	beq gedrueckt
+	
+	ldrb R8, [R1,R5]
+	ldrb R9, [R2,R5]
+	
+	strb R8, [R3,ODR]
+	strb R9, [R4,ODR]
+	
+	b schleife
+gedrueckt:
+add R5, #1
+cmp R5, #16
+beq voll
+b schleife
+
+voll:
+strb R8, [R3,ODR]
+strb R9, [R4,ODR]
+b voll
+	
+AnzeigeA:
+	.byte 0b11111111, 0b11011111, 0b10111111, 0b10011111, 0b01111111, 0b01011111, 0b00111111, 0b00011111, 0b11111111, 0b11011111, 0b10111111, 0b10011111, 0b01111111, 0b01011111, 0b00111111, 0b00011111
+
+AnzeigeB:
+	.byte 0b11111111, 0b11111111, 0b11111111, 0b11111111, 0b11111111, 0b11111111, 0b11111111, 0b11111111, 0b10111111, 0b10111111, 0b10111111, 0b10111111, 0b10111111, 0b10111111, 0b10111111, 0b10111111
+
+.end

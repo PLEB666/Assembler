@@ -1,0 +1,17 @@
+18:03:54 **** Incremental Build of configuration Debug for project 08_MFS_7Seg_S1_zaehl_Einer_IR ****
+make -j6 all 
+arm-none-eabi-gcc -mcpu=cortex-m3 -g3 -c -x assembler-with-cpp -MMD -MP -MF"Core/Src/mainasm.d" -MT"Core/Src/mainasm.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/mainasm.o" "../Core/Src/mainasm.s"
+arm-none-eabi-gcc -o "08_MFS_7Seg_S1_zaehl_Einer_IR.elf" @"objects.list"   -mcpu=cortex-m3 -T"D:\Schule\Inf H\schule workspace\workspace_ass\08_MFS_7Seg_S1_zaehl_Einer_IR\STM32L152RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="08_MFS_7Seg_S1_zaehl_Einer_IR.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: 08_MFS_7Seg_S1_zaehl_Einer_IR.elf
+ 
+arm-none-eabi-size   08_MFS_7Seg_S1_zaehl_Einer_IR.elf 
+arm-none-eabi-objdump -h -S  08_MFS_7Seg_S1_zaehl_Einer_IR.elf  > "08_MFS_7Seg_S1_zaehl_Einer_IR.list"
+   text	   data	    bss	    dec	    hex	filename
+  21656	    532	   1724	  23912	   5d68	08_MFS_7Seg_S1_zaehl_Einer_IR.elf
+Finished building: default.size.stdout
+ 
+Finished building: 08_MFS_7Seg_S1_zaehl_Einer_IR.list
+ 
+
+18:03:56 Build Finished. 0 errors, 0 warnings. (took 2s.78ms)
+

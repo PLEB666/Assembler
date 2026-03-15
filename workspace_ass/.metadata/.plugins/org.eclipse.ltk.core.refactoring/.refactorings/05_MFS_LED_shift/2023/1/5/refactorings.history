@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;05_MFS_LED_shift/070_MFS_LEDs_shift.launch&apos; to &apos;05_MFS_LED_shift.launch&apos;" description="Rename resource &apos;070_MFS_LEDs_shift.launch&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="070_MFS_LEDs_shift.launch" name="05_MFS_LED_shift.launch" stamp="1675074125019" updateReferences="true"/>
+</session>

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Delete 6 resources" deleteContents="false" description="Delete 6 resources" element1="/02_ARM_Mik_LED_blink/02_ARM_Mik_LED_Ampel Debug.launch" element2="/02_ARM_Mik_LED_blink/02_ARM_Mik_LED_Ampel Debug (1).launch" element3="/02_ARM_Mik_LED_blink/02_ARM_Mik_LED_blink.launch" element4="/02_ARM_Mik_LED_blink/02_ARM_Mik_LED_blink Debug.launch" element5="/02_ARM_Mik_LED_blink/02_ARM_Mik_LED_blink Debug (1).launch" element6="/02_ARM_Mik_LED_blink/02_ARM_Mik_LED_blink Debug (2).launch" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="6" stamp="1686588308357"/>
+</session>

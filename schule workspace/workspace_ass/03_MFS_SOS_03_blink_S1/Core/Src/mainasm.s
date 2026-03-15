@@ -1,0 +1,33 @@
+.syntax unified
+.equ L152,1
+.include "../Core/Src/regs.s"
+.global mainasm
+mainasm:
+
+main:
+
+	mov R0, #1000
+	LDR R1, =AnzeigeA
+	LDR R2, =AnzeigeB
+	LDR R3, =GPIOA
+	LDR R4, =GPIOB
+	over:
+		mov R9, #0
+	schleife:
+		LDRB R6, [R1,R9]
+		LDRB R7, [R2,R9]
+		STRB R6, [R3,ODR]
+		STRB R7, [R4,ODR]
+		bl wait_ms
+		ADD R9, #1
+		cmp R9, #16
+		beq over
+	b schleife
+
+AnzeigeA:
+	.byte 0b11111111, 0b11011111, 0b10111111, 0b10011111, 0b01111111, 0b01011111, 0b00111111, 0b00011111, 0b11111111, 0b11011111, 0b10111111, 0b10011111, 0b01111111, 0b01011111, 0b00111111, 0b00011111
+
+AnzeigeB:
+	.byte 0b11111111, 0b11111111, 0b11111111, 0b11111111, 0b11111111, 0b11111111, 0b11111111, 0b11111111, 0b10111111, 0b10111111, 0b10111111, 0b10111111, 0b10111111, 0b10111111, 0b10111111, 0b10111111
+
+.end

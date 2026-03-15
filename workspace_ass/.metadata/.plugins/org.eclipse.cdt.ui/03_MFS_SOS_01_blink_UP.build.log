@@ -1,0 +1,17 @@
+16:42:46 **** Incremental Build of configuration Debug for project 03_MFS_SOS_01_blink_UP ****
+make -j12 all 
+arm-none-eabi-gcc -mcpu=cortex-m3 -g3 -DDEBUG -c -x assembler-with-cpp -MMD -MP -MF"Core/Src/mainasm.d" -MT"Core/Src/mainasm.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/mainasm.o" "../Core/Src/mainasm.s"
+arm-none-eabi-gcc -o "03_MFS_SOS_01_blink_UP.elf" @"objects.list"   -mcpu=cortex-m3 -T"C:\Users\Alex\Desktop\workspace_ass\03_MFS_SOS_01_blink_UP\STM32L152RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="03_MFS_SOS_01_blink_UP.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: 03_MFS_SOS_01_blink_UP.elf
+ 
+arm-none-eabi-size   03_MFS_SOS_01_blink_UP.elf 
+arm-none-eabi-objdump -h -S  03_MFS_SOS_01_blink_UP.elf  > "03_MFS_SOS_01_blink_UP.list"
+   text	   data	    bss	    dec	    hex	filename
+  19696	    532	   1636	  21864	   5568	03_MFS_SOS_01_blink_UP.elf
+Finished building: default.size.stdout
+ 
+Finished building: 03_MFS_SOS_01_blink_UP.list
+ 
+
+16:42:47 Build Finished. 0 errors, 0 warnings. (took 793ms)
+

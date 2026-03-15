@@ -1,0 +1,17 @@
+23:05:26 **** Incremental Build of configuration Debug for project 01_ARM_Mik_LED ****
+make -j12 all 
+arm-none-eabi-gcc -mcpu=cortex-m3 -g3 -DDEBUG -c -x assembler-with-cpp -MMD -MP -MF"Core/Src/mainasm.d" -MT"Core/Src/mainasm.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/mainasm.o" "../Core/Src/mainasm.s"
+arm-none-eabi-gcc -o "01_ARM_Mik_LED.elf" @"objects.list"   -mcpu=cortex-m3 -T"C:\Users\Alex\Desktop\Schule TGI-E\Mikrocontroller\workspace_ass\01_ARM_Mik_LED\STM32L152RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="01_ARM_Mik_LED.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: 01_ARM_Mik_LED.elf
+ 
+arm-none-eabi-size   01_ARM_Mik_LED.elf 
+arm-none-eabi-objdump -h -S  01_ARM_Mik_LED.elf  > "01_ARM_Mik_LED.list"
+   text	   data	    bss	    dec	    hex	filename
+  19624	    532	   1636	  21792	   5520	01_ARM_Mik_LED.elf
+Finished building: default.size.stdout
+ 
+Finished building: 01_ARM_Mik_LED.list
+ 
+
+23:05:27 Build Finished. 0 errors, 0 warnings. (took 718ms)
+

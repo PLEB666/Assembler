@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;10_MFS_7Seg_ADC_Multiplex/140_MFS_7Seg_ADC_Multiplex.launch&apos; to &apos;10_MFS_7Seg_ADC_Multiplex.launch&apos;" description="Rename resource &apos;140_MFS_7Seg_ADC_Multiplex.launch&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="140_MFS_7Seg_ADC_Multiplex.launch" name="10_MFS_7Seg_ADC_Multiplex.launch" stamp="1675074807643" updateReferences="true"/>
+</session>

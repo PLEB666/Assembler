@@ -1,0 +1,10 @@
+11:22:31 **** Incremental Build of configuration Debug for project 130_MFS_7Seg_S1_zaehl_Multiplex ****
+make -j8 all 
+arm-none-eabi-size   130_MFS_7Seg_S1_zaehl_Multiplex.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21320	    532	   1724	  23576	   5c18	130_MFS_7Seg_S1_zaehl_Multiplex.elf
+Finished building: default.size.stdout
+ 
+
+11:22:31 Build Finished. 0 errors, 0 warnings. (took 277ms)
+

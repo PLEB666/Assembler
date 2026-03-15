@@ -1,0 +1,40 @@
+.syntax unified
+.equ L152,1
+.include "../Core/Src/regs.s"
+.global mainasm
+mainasm:
+
+.equ ZahlT, Bit12
+.equ ZahlH, Bit13
+.equ ZahlZ, Bit14
+.equ ZahlE, Bit15
+
+.equ Zahl1bis4, 0b1111000000000000
+
+.equ Taster,Bit1
+
+main:
+	/* Aufgabe 3
+	LDR R1, =Zahlen
+	LDRB R0,[R1,#9]
+	ADD R0, ZahlE
+	schleife:
+		BL MFS_sendWord
+		b schleife
+	*/
+	LDR R1, =Zahlen
+	reset:
+		mov R3, #0
+	schleife:
+		ldrb R0,[R1,R3]
+		ADD R0, ZahlE
+		bl MFS_sendWord
+		mov R0, #500
+		bl wait_ms
+		ADD R3, #1
+		b schleife
+
+Zahlen:
+	.byte 0b11111111, 0b10011111, 0b00100101, 0b00001101, 0b10011001, 0b01001001, 0b01000000, 0b00011101, 0b00000001, 0b00001001
+
+.end

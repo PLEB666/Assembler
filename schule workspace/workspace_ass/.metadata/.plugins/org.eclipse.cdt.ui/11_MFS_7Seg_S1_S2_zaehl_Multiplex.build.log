@@ -1,0 +1,20 @@
+10:45:30 **** Incremental Build of configuration Debug for project 11_MFS_7Seg_S1_S2_zaehl_Multiplex ****
+make -j8 all 
+arm-none-eabi-gcc -mcpu=cortex-m3 -g3 -c -x assembler-with-cpp -MMD -MP -MF"Core/Src/mainasm.d" -MT"Core/Src/mainasm.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/mainasm.o" "../Core/Src/mainasm.s"
+arm-none-eabi-gcc -o "11_MFS_7Seg_S1_S2_zaehl_Multiplex.elf" @"objects.list"   -mcpu=cortex-m3 -T"F:\Schule\Inf H\schule workspace\workspace_ass\11_MFS_7Seg_S1_S2_zaehl_Multiplex\STM32L152RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="11_MFS_7Seg_S1_S2_zaehl_Multiplex.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: 11_MFS_7Seg_S1_S2_zaehl_Multiplex.elf
+ 
+arm-none-eabi-size   11_MFS_7Seg_S1_S2_zaehl_Multiplex.elf 
+arm-none-eabi-objdump -h -S  11_MFS_7Seg_S1_S2_zaehl_Multiplex.elf  > "11_MFS_7Seg_S1_S2_zaehl_Multiplex.list"
+arm-none-eabi-objcopy  -O binary  11_MFS_7Seg_S1_S2_zaehl_Multiplex.elf  "11_MFS_7Seg_S1_S2_zaehl_Multiplex.bin"
+   text	   data	    bss	    dec	    hex	filename
+  21620	    532	   1724	  23876	   5d44	11_MFS_7Seg_S1_S2_zaehl_Multiplex.elf
+Finished building: default.size.stdout
+ 
+Finished building: 11_MFS_7Seg_S1_S2_zaehl_Multiplex.bin
+ 
+Finished building: 11_MFS_7Seg_S1_S2_zaehl_Multiplex.list
+ 
+
+10:45:30 Build Finished. 0 errors, 0 warnings. (took 649ms)
+

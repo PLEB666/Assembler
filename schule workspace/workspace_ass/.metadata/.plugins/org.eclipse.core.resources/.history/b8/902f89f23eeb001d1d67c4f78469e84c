@@ -1,0 +1,25 @@
+.syntax unified
+.equ L152,1
+.include "../Core/Src/regs.s"
+.global mainasm
+mainasm:
+
+.equ Zahl4, Bit12
+.equ Zahl3, Bit13
+.equ Zahl2, Bit14
+.equ Zahl1, Bit15
+.equ Taster,Bit1
+
+main:
+	LDR R1, =Zahlen
+	LDRB R0,[R1,#2]
+	ADD R0, Zahl4
+	schleife:
+		BL MFS_sendWord
+		b schleife
+
+
+Zahlen:
+	.byte 0b11111111, 0b10011111, 0b00100101, 0b00001101, 0b10011001, 0b01001001, 0b01000000, 0b00011101, 0b0000 0001
+
+.end
